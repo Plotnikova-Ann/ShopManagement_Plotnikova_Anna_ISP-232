@@ -7,7 +7,6 @@
             {
                 Shop shop = new Shop();
 
-                // Тестовые товары
                 shop.AddProduct("Молоко", 80, 10);
                 shop.AddProduct("Хлеб", 45, 15);
 
